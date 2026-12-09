@@ -1,4 +1,4 @@
-﻿name: Deploy landing to GitHub Pages
+name: Deploy landing to GitHub Pages
 on:
   push:
     branches: [main]
@@ -26,7 +26,7 @@ jobs:
       - run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: /redline-detailing-landing
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: out
   deploy:
